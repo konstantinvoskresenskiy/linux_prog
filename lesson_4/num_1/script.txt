@@ -1,0 +1,2 @@
+#env EDITOR = vim vidir
+#gg+V+G+~+ZZ

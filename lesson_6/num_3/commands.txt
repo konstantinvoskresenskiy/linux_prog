@@ -1,0 +1,7 @@
+g++ -O0 -flto -o sha1-benchmark-O0-lto sha1-benchmark.c
+
+    -O0 — отключает большинство стандартных оптимизаций.
+
+    -flto — включает Link Time Optimization. На этапе компиляции объектные файлы будут содержать специальное промежуточное представление, необходимое для LTO.
+
+gcc -O3 -flto -o sha1-benchmark-O3-lto sha1-benchmark.c -lssl -lcrypto
